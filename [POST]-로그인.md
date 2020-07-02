@@ -32,8 +32,15 @@ NONE
 
 ```json
 {
-    "success": true,
-    "message": "로그인 성공"
+    "message": {
+        "success": true,
+        "message": "로그인 성공"
+    },
+    "useridx": [
+        {
+            "userIdx": 1
+        }
+    ]
 }
 ```
 
@@ -66,3 +73,4 @@ NONE
 ```
 
 ------
+
