@@ -18,14 +18,14 @@ Content-Type: multipart/form-data
 | ------- | --------------------------- | ------ | ---- |
 | image   | 이미지                      | file   |      |
 | oom     | 꽃(0)인지 꽃다발(1)인지     | String |      |
-| userIdx | 게시글을 올린 사람의 DB Idx | String |      |
+| userIdx | 게시글을 올린 사람의 DB Idx | Idx |      |
 | text    | 게시글 내용                 | String |      |
 
 ### 요청 바디
 
 ```json
 {
-    "image": ".jpg"
+    "image": ".jpg",
     "oom": "0",
     "userIdx": "1",
     "text": "이 꽃은 무엇인가요?"
