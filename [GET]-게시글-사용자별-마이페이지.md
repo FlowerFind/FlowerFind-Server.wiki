@@ -30,7 +30,7 @@ http://e979a4ac53f6.ngrok.io/boards/getboard?userIdx=2
 
 | key       | 설명                    | 타입   | 비고       |
 | --------- | ----------------------- | ------ | ---------- |
-| boardIdx  | 게시글 번호             | String |            |
+| boardIdx  | 게시글 번호             | Int |            |
 | date      | 게시글 업로드 날짜      | String |            |
 | url       | 게시글 이미지 url       | String |            |
 | oneormany | 꽃(0)인지 꽃다발(1)인지 | String |            |
