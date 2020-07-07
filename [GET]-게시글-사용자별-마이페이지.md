@@ -37,13 +37,22 @@ http://e979a4ac53f6.ngrok.io/boards/getboard
 ```json
 [
     {
-        "boardIdx": 2,
-        "date": "2020-07-04",
-        "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593790737257.jpg",
+        "boardIdx": 5,
+        "date": "2020-07-08",
+        "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594143448358.jpg",
         "oneormany": 0,
-        "userIdx": 2,
-        "text": "이름이 궁금해요~~ ",
-        "username": "song"
+        "userIdx": 5,
+        "text": "작약인 거 같은데... 맞나요?",
+        "username": "find"
+    },
+    {
+        "boardIdx": 6,
+        "date": "2020-07-08",
+        "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594143481937.jpg",
+        "oneormany": 0,
+        "userIdx": 5,
+        "text": "이 꽃은 무엇인가요?",
+        "username": "find"
     }
 ]
 ```
