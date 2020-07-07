@@ -12,6 +12,22 @@
 Content-Type: multipart/form-data
 ```
 
+#### 요청 값 설명
+
+| key        | 설명    | 타입   | 비고 |
+| ---------- | ------- | ------ | ---- |
+| image      | 이미지  | file   |      |
+| flowername | 꽃 이름 | String |      |
+
+### 요청 바디
+
+```json
+{
+    "image": ".jpg",
+    "flowername": "장미"
+}
+```
+
 
 
 ### 응답 바디
