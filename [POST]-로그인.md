@@ -7,7 +7,7 @@
 ### 요청 헤더
 
 ```json
-NONE
+token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxLCJpZCI6Im55b3VuZyIsImlhdCI6MTU5NDA0Njk5NywiZXhwIjoxNTk0MDUwNTk3LCJpc3MiOiJhZG1pbiJ9.jnrgVWdrHLiRPVrAiks46t-Yr7Y7WlxwFWBZ_cDPQMM"
 ```
 
 #### 요청 값 설명
@@ -36,11 +36,13 @@ NONE
         "success": true,
         "message": "로그인 성공"
     },
-    "useridx": [
-        {
-            "userIdx": 1
-        }
-    ]
+    "useridx": {
+        "userIdx": 1
+    },
+    "token": {
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxLCJpZCI6Im55b3VuZyIsImlhdCI6MTU5NDEwNTAwMiwiZXhwIjo4Nzk5NDEwNTAwMiwiaXNzIjoiYWRtaW4ifQ.mv1js-77YxxRwZfRdPxm5pEQMAU4k9hkMQkzZtWQsiA",
+        "refreshToken": "rYaABAnADt0ommuv52YopITJoHnauuoGeijIv4vJMZw88osbRwlHWElPdBu1BbLsQwb5Ov7v9DCX0fyWYjtmXnpOsO2KqfCUuaePfOp6Sa4lxRC320MufHqymOkSjKy0QNdDDwZA1geu4qvM97ZThNM5XSHxG8EdSJ12QJ5fAu5QonHGrFRcpwY8jqFV2Mb63YKIWqjs4HB12yxn2yv0f2XtmOPbx6IkDQ8iqovpyX28YhDTuMCRU9rLGar4V4tU"
+    }
 }
 ```
 
