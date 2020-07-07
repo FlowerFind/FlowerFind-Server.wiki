@@ -2,7 +2,7 @@
 
 | 메소드 | 경로               | 짧은 설명             |
 | ------ | ------------------ | --------------------- |
-| POST   | /flower/flowerinfo | 판별된 꽃에 대한 정보 |
+| POST   | /flower/flowerinfo | 판별된 꽃에 대한 정보와 검색한 이미지 DB에 저장 |
 
 
 
@@ -17,14 +17,14 @@ Content-Type: multipart/form-data
 | key        | 설명    | 타입   | 비고 |
 | ---------- | ------- | ------ | ---- |
 | image      | 이미지  | file   |      |
-| flowername | 꽃 이름 | String |      |
+| name | 꽃 이름 | String |      |
 
 ### 요청 바디
 
 ```json
 {
     "image": ".jpg",
-    "flowername": "장미"
+    "name": "매리골드"
 }
 ```
 
@@ -49,28 +49,31 @@ Content-Type: multipart/form-data
 ```json
 {
     "message": "정보 가져오기 성공",
-    "imgUrl": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593672693277.jpg",
+    "imgUrl": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131457672.jpg",
     "flowerInfo": [
         {
-            "flowerIdx": 3,
-            "name": "튤립",
-            "branch": "2 ~ 9mm의 가시",
-            "breeding": "봄에 파종",
+            "flowerIdx": 10,
+            "name": "매리골드",
+            "branch": "0",
+            "breeding": "0",
             "watering": "일주일에 한번"
         }
     ],
     "imgList": [
         {
-            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593669298091.jpg"
+            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131352126.jpg"
         },
         {
-            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593669367642.jpg"
+            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131387958.jpg"
         },
         {
-            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593669554201.jpg"
+            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131403253.jpg"
         },
         {
-            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1593672693277.jpg"
+            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131425736.jpg"
+        },
+        {
+            "url": "https://img-ff-server.s3.ap-northeast-2.amazonaws.com/1594131457672.jpg"
         }
     ]
 }
