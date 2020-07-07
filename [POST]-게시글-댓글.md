@@ -16,7 +16,6 @@ token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxLCJpZCI6Im55b3VuZyIs
 
 | key      | 설명            | 타입   | 비고 |
 | -------- | --------------- | ------ | ---- |
-| userIdx  | 댓글 작성자 Idx | Int    |      |
 | text     | 댓글 내용       | String |      |
 | boardIdx | 게시글 idx      | Int    |      |
 
@@ -24,7 +23,6 @@ token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxLCJpZCI6Im55b3VuZyIs
 
 ```json
 {
-	"userIdx": "2",
     "text": "메리골드",
     "boardIdx": "2"
 }
