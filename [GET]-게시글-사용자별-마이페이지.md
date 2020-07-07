@@ -12,16 +12,10 @@
 token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4IjoxLCJpZCI6Im55b3VuZyIsImlhdCI6MTU5NDA0Njk5NywiZXhwIjoxNTk0MDUwNTk3LCJpc3MiOiJhZG1pbiJ9.jnrgVWdrHLiRPVrAiks46t-Yr7Y7WlxwFWBZ_cDPQMM"
 ```
 
-#### 요청 값 설명
-
-| key     | 설명              | 타입 | 비고 |
-| ------- | ----------------- | ---- | ---- |
-| userIdx | 게시글 작성자 Idx | Int  |      |
-
 ### 요청 url
 
 ```json
-http://e979a4ac53f6.ngrok.io/boards/getboard?userIdx=2
+http://e979a4ac53f6.ngrok.io/boards/getboard
 ```
 
 
