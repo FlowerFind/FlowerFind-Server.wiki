@@ -27,7 +27,7 @@ http://e979a4ac53f6.ngrok.io/boards/getboardlist
 | boardIdx  | 게시글 번호             | Int    |      |
 | date      | 게시글 업로드 날짜      | String |      |
 | url       | 게시글 이미지 url       | String |      |
-| oneormany | 꽃(0)인지 꽃다발(1)인지 | String |      |
+| oneormany | 꽃(0)인지 꽃다발(1)인지 | Int |      |
 | userIdx   | 게시글 작성자의 idx     | Int    |      |
 | text      | 게시글 내용             | String |      |
 | username  | 게시글 작성자의 이름    | String |      |
