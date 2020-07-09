@@ -17,8 +17,8 @@ Content-Type: multipart/form-data
 | key     | 설명                        | 타입   | 비고 |
 | ------- | --------------------------- | ------ | ---- |
 | image   | 이미지                      | file   |      |
-| oom     | 꽃(0)인지 꽃다발(1)인지     | String |      |
-| userIdx | 게시글을 올린 사람의 DB Idx | Idx |      |
+| oom     | 꽃(0)인지 꽃다발(1)인지     | Int |      |
+| userIdx | 게시글을 올린 사람의 DB Idx | Int |      |
 | text    | 게시글 내용                 | String |      |
 
 ### 요청 바디
